@@ -1,0 +1,10 @@
+# Runtime dependencies for the notebook.
+numpy
+matplotlib
+pandas
+seaborn
+scipy
+tqdm
+
+# Kernel used by Jupyter / VS Code's Jupyter extension.
+ipykernel
